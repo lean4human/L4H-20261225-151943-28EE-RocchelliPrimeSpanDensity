@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261225-151943-28EE-RocchelliPrimeSpanDensity",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "f5af184628a3361731bb1fbc5d7ed71978bdb497f554dfdd45b26582e29efda9",
+      "source": {
+        "revision": "94386fdb8efb1c6aa82f55d21bfd9933474e16b8",
+        "path": "README.md",
+        "sha256": "033f1507a31242eefa8d297367e80403d4b9200a43aa2c6b904de1af1732ed1e",
+        "authors": [
+          "Alain Rocchelli"
+        ],
+        "locator": "Alain Rocchelli, OEIS A381850, revision forty, lines five and six for membership and line nine for the conjectured limit. Line twenty one gives the first index.",
+        "prior_credit": "Alain Rocchelli proposed this limit in May 2025. Robert Israel supplied an extended table. A later note by ckpxgfnksd-max reports a positive lower density. Open Math Agents contributors studied a complementary formulation."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $q<p<r$ be three consecutive primes in increasing order. Select the middle prime $p$ exactly when $r-q<2\\log p$, where $\\log$ is the natural logarithm. Exclude $2$, which has no preceding prime.\n\nWrite $a(n)$ for the $n$th selected prime in increasing order, starting at $n=1$, and let $\\pi(x)$ count all primes at most $x$. Are there infinitely many selected primes, with\n$$\\lim_{n\\to\\infty}\\frac{n}{\\pi(a(n))}=1-\\frac{3}{e^2}\\,?$$",
+          "title": "Relative density of primes with a short span between their neighbors",
+          "value": "The proposed constant tests the distribution of the sum of two successive prime gaps. Finite counts and lower bounds leave its value undecided."
+        },
+        "zh": {
+          "statement": "设 $q<p<r$ 为从小到大排列的三个连续素数。当且仅当 $r-q<2\\log p$ 时选取中间的素数 $p$，其中 $\\log$ 为自然对数。素数 $2$ 没有前一个素数，故排除。\n\n将入选素数从小到大排列，从 $n=1$ 起记第 $n$ 项为 $a(n)$。记 $\\pi(x)$ 为不超过 $x$ 的素数个数。入选素数是否有无穷多个，且满足\n$$\\lim_{n\\to\\infty}\\frac{n}{\\pi(a(n))}=1-\\frac{3}{e^2}\\,?$$",
+          "title": "左右相邻素数之差较小的素数的相对密度",
+          "value": "这个常数描述两个相继素数间隔之和的分布。已有的有限计数和下界还不能确定这个极限。"
+        }
+      }
+    }
+  }
 }
