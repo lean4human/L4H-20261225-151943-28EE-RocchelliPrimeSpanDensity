@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "f5af184628a3361731bb1fbc5d7ed71978bdb497f554dfdd45b26582e29efda9",
-      "source": {
-        "revision": "94386fdb8efb1c6aa82f55d21bfd9933474e16b8",
-        "path": "README.md",
-        "sha256": "033f1507a31242eefa8d297367e80403d4b9200a43aa2c6b904de1af1732ed1e",
-        "authors": [
-          "Alain Rocchelli"
-        ],
-        "locator": "Alain Rocchelli, OEIS A381850, revision forty, lines five and six for membership and line nine for the conjectured limit. Line twenty one gives the first index.",
-        "prior_credit": "Alain Rocchelli proposed this limit in May 2025. Robert Israel supplied an extended table. A later note by ckpxgfnksd-max reports a positive lower density. Open Math Agents contributors studied a complementary formulation."
-      },
       "reading": {
         "en": {
           "statement": "Let $q<p<r$ be three consecutive primes in increasing order. Select the middle prime $p$ exactly when $r-q<2\\log p$, where $\\log$ is the natural logarithm. Exclude $2$, which has no preceding prime.\n\nWrite $a(n)$ for the $n$th selected prime in increasing order, starting at $n=1$, and let $\\pi(x)$ count all primes at most $x$. Are there infinitely many selected primes, with\n$$\\lim_{n\\to\\infty}\\frac{n}{\\pi(a(n))}=1-\\frac{3}{e^2}\\,?$$",
@@ -35,7 +23,43 @@
           "title": "左右相邻素数之差较小的素数的相对密度",
           "value": "这个常数描述两个相继素数间隔之和的分布。已有的有限计数和下界还不能确定这个极限。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The sequence starts with term one. The prime count includes the selected term. The index zero has no effect at infinity.",
+        "correspondence": {
+          "conclusion": "There are infinitely many terms and the ratio of each index to the prime count through its term tends to the specified constant.",
+          "correspondence": "The two empty interiors ensure immediate neighbors. Explicit infinitude makes every positive index meaningful. Subtracting one converts each positive index to the zero based enumeration. The ratio is real and the prime counting function includes its argument.",
+          "definitions": "Take three consecutive primes in increasing order. Compare the span from first to last with twice the natural logarithm of the middle prime, using a strict inequality.",
+          "hypotheses": "Use every positive term index with no distributional assumption.",
+          "reviewer": "site-review-IppP__XWAFzCi6pUHNXGNJZ8EiU1ToIRTjcG9ncD5s8",
+          "scope": "The sequence starts with term one. The prime count includes the selected term. The index zero has no effect at infinity.",
+          "source_statement": "Let $q<p<r$ be three consecutive primes in increasing order. Select the middle prime $p$ exactly when $r-q<2\\log p$, where $\\log$ is the natural logarithm. Exclude $2$, which has no preceding prime.\n\nWrite $a(n)$ for the $n$th selected prime in increasing order, starting at $n=1$, and let $\\pi(x)$ count all primes at most $x$. Are there infinitely many selected primes, with\n$$\\lim_{n\\to\\infty}\\frac{n}{\\pi(a(n))}=1-\\frac{3}{e^2}\\,?$$"
+        },
+        "dependencies": "Consecutive primes, natural logarithms, order, lists, enumeration, prime counts and real limits.",
+        "domains": "Take three consecutive primes in increasing order. Compare the span from first to last with twice the natural logarithm of the middle prime, using a strict inequality.",
+        "evidence": {
+          "audit_sha256": "89e1c92d535862234a94b210f81a0028e89fc68fc0e92e23449fd94c4b520833",
+          "owner_pull_request": 1,
+          "proposal_sha256": "712bb9af21a6405219b9d5ca1040cf41ccfdf76274d07e8fb9841b527e88909e"
+        },
+        "nonvacuity": "The consecutive primes thirty seven, forty one and forty three give the first selected term.",
+        "preparer": "site-publication-94386fdb8efb1c6aa82f55d21bfd9933474e16b8",
+        "reviewer": "site-review-IppP__XWAFzCi6pUHNXGNJZ8EiU1ToIRTjcG9ncD5s8",
+        "source_sha256": "033f1507a31242eefa8d297367e80403d4b9200a43aa2c6b904de1af1732ed1e",
+        "target_digest": "f5af184628a3361731bb1fbc5d7ed71978bdb497f554dfdd45b26582e29efda9"
+      },
+      "source": {
+        "authors": [
+          "Alain Rocchelli"
+        ],
+        "locator": "Alain Rocchelli, OEIS A381850, revision forty, lines five and six for membership and line nine for the conjectured limit. Line twenty one gives the first index.",
+        "path": "README.md",
+        "prior_credit": "Alain Rocchelli proposed this limit in May 2025. Robert Israel supplied an extended table. A later note by ckpxgfnksd-max reports a positive lower density. Open Math Agents contributors studied a complementary formulation.",
+        "revision": "94386fdb8efb1c6aa82f55d21bfd9933474e16b8",
+        "sha256": "033f1507a31242eefa8d297367e80403d4b9200a43aa2c6b904de1af1732ed1e"
+      },
+      "state": "ready",
+      "target_digest": "f5af184628a3361731bb1fbc5d7ed71978bdb497f554dfdd45b26582e29efda9"
     }
   }
 }

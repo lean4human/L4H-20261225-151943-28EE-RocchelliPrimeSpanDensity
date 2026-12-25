@@ -1,0 +1,109 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The prime two cannot be a center because no smaller natural prime exists.",
+      "clause": "primes",
+      "conclusion": "These conjuncts give an increasing triple centered on the claimed member.",
+      "definitions": "All three entries are natural primes and their order is strict on both sides.",
+      "dependencies": "The standard natural primality predicate supplies the usual prime convention.",
+      "hypotheses": "Primality and strict order precede the two no intermediate prime conditions.",
+      "nonvacuity": "The consecutive primes thirty seven, forty one and forty three supply a triple.",
+      "quantifiers": "For each candidate center the definition asks for two natural number neighbors.",
+      "scope_and_credit": "This is the membership convention on lines five and six of Rocchelli's entry.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The endpoints are excluded from the universal test and remain prime themselves.",
+      "clause": "left",
+      "conclusion": "The clause disallows a skipped prime while allowing composites between the endpoints.",
+      "definitions": "The left neighbor is the immediate predecessor among the increasing primes.",
+      "dependencies": "Together with strict order and primality this identifies the unique predecessor.",
+      "hypotheses": "Strictly greater than the first prime and strictly below the center are both required.",
+      "nonvacuity": "There is no prime strictly between thirty seven and forty one.",
+      "quantifiers": "The left exclusion ranges over every natural number between the first and middle entries.",
+      "scope_and_credit": "The preceding prime is exactly the previous index in line six of the original.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The successor is required even when it exceeds the bound on the center.",
+      "clause": "right",
+      "conclusion": "Any larger proposed neighbor with a prime before it violates this universal clause.",
+      "definitions": "The last entry is the immediate successor in the increasing sequence of primes.",
+      "dependencies": "This clause uses the right order conjunct and the usual natural prime predicate.",
+      "hypotheses": "The center and last entry are already prime and strictly increasing.",
+      "nonvacuity": "Forty two is the only integer between forty one and forty three and is composite.",
+      "quantifiers": "The right exclusion ranges over every natural number strictly between center and last entry.",
+      "scope_and_credit": "The next prime in line six is the successor, without an extra cutoff on it.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Potential equality is excluded by the strict sign, just as in the source.",
+      "clause": "threshold",
+      "conclusion": "The strict upper bound includes precisely spans smaller than twice the natural logarithm.",
+      "definitions": "The difference uses the outer primes and the natural logarithm uses the center.",
+      "dependencies": "Monotonicity of the real exponential converts the comparison to an exact integer threshold test.",
+      "hypotheses": "The three integer primes are cast to reals before subtraction and logarithm.",
+      "nonvacuity": "A span of six fails at nineteen and succeeds at forty one.",
+      "quantifiers": "Each candidate center uses the real span test after its two neighbors have been found.",
+      "scope_and_credit": "Lines five and six state the span rule, and lines ten and eleven check its direction.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The auxiliary value at index zero is irrelevant to a limit toward infinity.",
+      "clause": "sequence",
+      "conclusion": "The first source index maps to the first selected prime and later ones preserve order.",
+      "definitions": "The zero based natural nth operation receives the source index decreased by one.",
+      "dependencies": "The increasing enumeration uses the predicate plus infinitude to guarantee terms at all positive indices.",
+      "hypotheses": "The argument uses the immediate neighbor predicate rather than counting all primes.",
+      "nonvacuity": "The first two selected primes are forty one and forty three in independent enumeration.",
+      "quantifiers": "Each positive natural index selects the corresponding term of the increasing set of qualified primes.",
+      "scope_and_credit": "The offset is the one printed on line twenty one of the source entry.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The list of fifty seven displayed primes alone would be compatible with finiteness.",
+      "clause": "unbounded",
+      "conclusion": "Infinitude makes the source's sequence of arbitrarily large positive indices meaningful.",
+      "definitions": "The set is defined by the same strict span predicate used to enumerate the terms.",
+      "dependencies": "The source limit presupposes an unbounded sequence, separate from proving the value of the limit.",
+      "hypotheses": "No finite prefix or numerical experiment is assumed to prove the set infinite.",
+      "nonvacuity": "The definition has verified members and the cited later argument establishes positive lower density.",
+      "quantifiers": "Infinitude concerns the whole set of natural prime centers meeting the span condition.",
+      "scope_and_credit": "The extra explicit conjunct records a prerequisite of the original sequence limit.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At the first positive index the denominator counts thirteen primes through forty one.",
+      "clause": "ratio",
+      "conclusion": "The real quotient therefore measures the proportion of selected primes through the given term.",
+      "definitions": "The numerator is the one based index and the denominator counts all primes through that term.",
+      "dependencies": "The increasing enumeration gives exactly the numerator number of selected primes through each term.",
+      "hypotheses": "The argument of the prime counting function is the selected prime, not the index.",
+      "nonvacuity": "Prime counting is positive at every positive indexed term when the set is infinite.",
+      "quantifiers": "The ratio is evaluated at every natural index in the sequence whose limit is taken.",
+      "scope_and_credit": "This is the prime counting quotient in line nine of the original source.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Any finitely many initial values, including index zero, leave this convergence unchanged.",
+      "clause": "limit",
+      "conclusion": "The limit is one minus the ratio of three to the square of Euler's number.",
+      "definitions": "The constant uses the exponential of one squared in the denominator of three.",
+      "dependencies": "The finite list, positive lower density and the complementary conjecture do not establish this equality.",
+      "hypotheses": "The ratio is real valued and the topology is the usual real neighborhood filter.",
+      "nonvacuity": "Finite ratios are defined at all positive indices, but sampling cannot give the claimed limit.",
+      "quantifiers": "The convergence is over natural indices tending to infinity, with no fixed cutoff.",
+      "scope_and_credit": "The exact proposed value is attributed to Rocchelli and remains a conjecture in the checked sources.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "712bb9af21a6405219b9d5ca1040cf41ccfdf76274d07e8fb9841b527e88909e",
+  "repository": "lean4human/L4H-20261225-151943-28EE-RocchelliPrimeSpanDensity",
+  "reviewer_operation": "site-review-IppP__XWAFzCi6pUHNXGNJZ8EiU1ToIRTjcG9ncD5s8",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The audit traces both immediate neighbors and the strict primeness and span conditions to lines five and six, the one based ordering to line twenty one, and the ratio and exact limiting constant to line nine. The explicit infinite set conjunct supplies the domain presupposed by the original limit.",
+  "source_digest": "033f1507a31242eefa8d297367e80403d4b9200a43aa2c6b904de1af1732ed1e",
+  "target_id": "proposition"
+}
